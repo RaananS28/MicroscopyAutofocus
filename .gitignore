@@ -1,0 +1,64 @@
+# Build outputs & binaries
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.pri
+*.xr.xml
+*.msix
+*.appxsym
+*.msixbundle
+*.appxupload
+AppPackages/
+AutofocusUWP/bin/
+AutofocusUWP/obj/
+AutofocusUWP/AppPackages/
+
+# Signing certificates & private keys (never commit credentials or keys!)
+*.pfx
+*.snk
+*.key
+*.pem
+.env
+.env.*
+
+# Large microscopy datasets, backups & profiler dumps
+BloodReportProjectData/
+prepared/
+outputs/
+backups/
+*.u16
+*.tif
+*.tiff
+*.raw
+*.ncu-rep
+*.ncu-repz
+*.mp4
+*.pgm
+
+# Python, NuGet & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vs/
+.vscode/
+*.user
+*.suo
+packages/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+*.log
+tmp/
+temp/
